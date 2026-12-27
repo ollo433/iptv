@@ -3,7 +3,7 @@
 https://dash2.antik.sk/live/test_one_plus_one_int_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="1Plus1Marafon.ua" tvg-chno="8141" tvg-name="1+1 Marafon" tvg-logo="https://i.imgur.com/smQKa2G.png" tvg-country="UA" tvg-language="ukr" group-title="General" nexus-score="100",1+1 Marafon (1080p)
 https://dash2.antik.sk/live/1plus1_marathon/playlist.m3u8
-#EXTINF:-1 tvg-id="100NEWS.ua" tvg-chno="8143" tvg-name="100% NEWS" tvg-logo="https://i.imgur.com/bSXKdK5.png" tvg-country="UA" tvg-language="rus;ukr" group-title="News" nexus-score="98",100% NEWS (576p)
+#EXTINF:-1 tvg-id="100NEWS.ua" tvg-chno="8143" tvg-name="100% NEWS" tvg-logo="https://i.imgur.com/bSXKdK5.png" tvg-country="UA" tvg-language="rus;ukr" group-title="News" nexus-score="99",100% NEWS (576p)
 http://85.238.112.40:8810/hls_sec/239.33.16.32-.m3u8
 #EXTINF:-1 tvg-id="24Kanal.ua" tvg-chno="8145" tvg-name="24 Kanal" tvg-logo="https://pbs.twimg.com/profile_images/1498285886714298374/EMSJzC-0_400x400.jpg" tvg-country="UA" tvg-language="ukr" group-title="News" nexus-score="100",24 Kanal (720p)
 https://cdn15.live-tv.cloud/ua_infinitas_tv/news24-abr/playlist.m3u8
@@ -34,7 +34,7 @@ https://streamvideol1.luxnet.ua/news24/smil:news24.stream.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Channel5.ua" tvg-chno="8164" tvg-name="Channel 5" tvg-logo="https://i.imgur.com/a9JJXPk.png" tvg-country="UA" tvg-language="ukr" group-title="News" nexus-score="100",Channel 5 (1080p)
 https://api-tv.ipnet.ua/api/v1/manifest/2118742539.m3u8
 #EXTINF:-1 tvg-id="Channel7Ukraine.ua" tvg-chno="8165" tvg-name="Channel 7 Ukraine" tvg-logo="https://i.imgur.com/9Ll0BIo.png" tvg-country="UA" tvg-language="ukr" group-title="General" nexus-score="0",Channel 7 Ukraine (720p)
-https://cdn15.live-tv.cloud/ua_infinitas_tv/7tvod-abr/playlist.m3u8
+http://cdn10.live-tv.od.ua:8081/7tvod/7tvod-abr/7tvod/7tvod/playlist.m3u8
 #EXTINF:-1 tvg-id="Channel8.ua" tvg-chno="8166" tvg-name="Channel 8" tvg-logo="https://i.imgur.com/6Sr5vJD.png" tvg-country="UA" tvg-language="ukr" group-title="Undefined" nexus-score="100",Channel 8
 #EXTVLCOPT:http-user-agent=curl/8.16.0
 https://ext.cdn.nashnet.tv/228.0.0.138/index.m3u8
@@ -141,7 +141,7 @@ https://cdn15.live-tv.cloud/ua_infinitas_tv/ntn-abr/playlist.m3u8
 #EXTINF:-1 tvg-id="ObozrevatelTV.ua" tvg-chno="8246" tvg-name="Obozrevatel TV" tvg-logo="https://i.imgur.com/ubldSBv.png" tvg-country="UA" tvg-language="ukr" group-title="News" nexus-score="100",Obozrevatel TV
 #EXTVLCOPT:http-user-agent=curl/8.16.0
 https://ext.cdn.nashnet.tv/228.0.0.148/index.m3u8
-#EXTINF:-1 tvg-id="ObshchestvennoeNezavisimoeTelevidenie.ua" tvg-chno="8247" tvg-name="Obshchestvennoe Nezavisimoe Televidenie" tvg-logo="https://i.imgur.com/jFP50g2.png" tvg-country="UA" tvg-language="rus" group-title="News" nexus-score="98",Obshchestvennoe Nezavisimoe Televidenie (576p)
+#EXTINF:-1 tvg-id="ObshchestvennoeNezavisimoeTelevidenie.ua" tvg-chno="8247" tvg-name="Obshchestvennoe Nezavisimoe Televidenie" tvg-logo="https://i.imgur.com/jFP50g2.png" tvg-country="UA" tvg-language="rus" group-title="News" nexus-score="99",Obshchestvennoe Nezavisimoe Televidenie (576p)
 http://85.238.112.40:8810/hls_sec/239.33.75.33-.m3u8
 #EXTINF:-1 tvg-id="OnePlanet.ua" tvg-chno="8248" tvg-name="One Planet" tvg-logo="https://i.imgur.com/N7FBNjV.png" tvg-country="UA" tvg-language="ukr" group-title="General" nexus-score="0",One Planet (1080p)
 http://dtv.vol.net.ua/OnePlanet/index.m3u8
@@ -183,7 +183,7 @@ http://cdn10.live-tv.od.ua:8081/sferarv/sferarv-abr/playlist.m3u8
 #EXTINF:-1 tvg-id="Simon.ua" tvg-chno="8275" tvg-name="Simon" tvg-logo="https://i.imgur.com/FfYVCJC.png" tvg-country="UA" tvg-language="ukr;rus" group-title="General" nexus-score="100",Simon (720p)
 https://hls.simon.ua/live-HD/live/playlist.m3u8
 #EXTINF:-1 tvg-id="SK1.ua" tvg-chno="8276" tvg-name="SK 1" tvg-logo="https://i.imgur.com/XiXwr5h.png" tvg-country="UA" tvg-language="ukr" group-title="News" nexus-score="100",SK 1 (720p)
-http://cdn10.live-tv.od.ua:8081/sk1zt/sk1zt720p/playlist.m3u8
+http://cdn10.live-tv.od.ua:8081/sk1zt/sk1zt-abr/playlist.m3u8
 #EXTINF:-1 tvg-id="Sonce.ua" tvg-chno="8277" tvg-name="Sonce" tvg-logo="https://i.imgur.com/MrkQLTp.png" tvg-country="UA" tvg-language="ukr" group-title="Entertainment" nexus-score="100",Sonce
 #EXTVLCOPT:http-user-agent=curl/8.16.0
 https://ext.cdn.nashnet.tv/228.0.0.165/index.m3u8
@@ -215,7 +215,7 @@ https://tuso.cdn-01.cosmonova.net.ua/hls/tuso_ua.m3u8
 https://vs2126.vcdn.biz/c27a63fda28be51f87a7d0046de1f4b8_megogo/live/hls/b/700_2490/u_sid/0/o/71044361/rsid/393818da-edd4-44bd-b2db-4ebf226abd3d/u_uid/0/u_vod/1/u_device/cms_webandroid/u_devicekey/_site_mobile/lip/5.63.189.224*asn/u_did/web_0voqy4czLIxD4iwJZ0z0GctEMa9GIH7A/type.live/playlist.m3u8
 #EXTINF:-1 tvg-id="TV7Plus.ua" tvg-chno="8304" tvg-name="TV7+" tvg-logo="https://i.imgur.com/PcTDZ8e.png" tvg-country="UA" tvg-language="ukr" group-title="General" nexus-score="0",TV7+
 https://tv7plus.com/hls/tv7_site.m3u8
-#EXTINF:-1 tvg-id="TVA.ua" tvg-chno="8305" tvg-name="TVA" tvg-logo="https://i.imgur.com/PtTQ5lv.png" tvg-country="UA" tvg-language="ukr" group-title="Undefined" nexus-score="96",TVA (720p)
+#EXTINF:-1 tvg-id="TVA.ua" tvg-chno="8305" tvg-name="TVA" tvg-logo="https://i.imgur.com/PtTQ5lv.png" tvg-country="UA" tvg-language="ukr" group-title="Undefined" nexus-score="98",TVA (720p)
 http://hls.cdn.ua/tva.ua_live/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="UPLTV.ua" tvg-chno="8309" tvg-name="UPL.TV" tvg-logo="https://s4.vcdn.biz/static/f/9219528031/image.jpg" tvg-country="UA" tvg-language="ukr" group-title="Sports" nexus-score="0",UPL.TV (360p)
 http://dtv.vol.net.ua/UPL-TV/index.m3u8
@@ -223,20 +223,20 @@ http://dtv.vol.net.ua/UPL-TV/index.m3u8
 http://dtv.vol.net.ua/Viasat-Explore/index.m3u8
 #EXTINF:-1 tvg-id="ViasatKino.ua" tvg-chno="8312" tvg-name="Viasat Kino" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2b/Viasat_Kino_Logo_2025.svg" tvg-country="UA" tvg-language="eng;rus;lav;bul;ron" group-title="Movies" nexus-score="100",Viasat Kino (1080p)
 http://176.61.157.250/TV1000/index.m3u8
-#EXTINF:-1 tvg-id="ViasatKinoAction.ua" tvg-chno="8313" tvg-name="Viasat Kino Action" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a9/Viasat_Kino_Action_2025.svg/revision/latest?cb=20250506212526" tvg-country="UA" tvg-language="rus;eng;lat" group-title="Movies" nexus-score="3",Viasat Kino Action (1080p)
+#EXTINF:-1 tvg-id="ViasatKinoAction.ua" tvg-chno="8313" tvg-name="Viasat Kino Action" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a9/Viasat_Kino_Action_2025.svg/revision/latest?cb=20250506212526" tvg-country="UA" tvg-language="rus;eng;lat" group-title="Movies" nexus-score="2",Viasat Kino Action (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://138.201.201.47/playlist.php?id=viasat_action
-#EXTINF:-1 tvg-id="ViasatKinoComedy.ua" tvg-chno="8314" tvg-name="Viasat Kino Comedy" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/73/Viasat_Kino_Comedy_2025.svg/revision/latest?cb=20250506212506" tvg-country="UA" tvg-language="rus;eng;lat" group-title="Movies" nexus-score="15",Viasat Kino Comedy (1080p)
+#EXTINF:-1 tvg-id="ViasatKinoComedy.ua" tvg-chno="8314" tvg-name="Viasat Kino Comedy" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/73/Viasat_Kino_Comedy_2025.svg/revision/latest?cb=20250506212506" tvg-country="UA" tvg-language="rus;eng;lat" group-title="Movies" nexus-score="10",Viasat Kino Comedy (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://138.201.201.47/playlist.php?id=viasat_comedy
-#EXTINF:-1 tvg-id="ViasatKinoWorld.ua" tvg-chno="8315" tvg-name="Viasat Kino World" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/56/Viasat_Kino_World_2025.svg/revision/latest?cb=20250506211132" tvg-country="UA" tvg-language="rus" group-title="Movies" nexus-score="36",Viasat Kino World (576p)
+#EXTINF:-1 tvg-id="ViasatKinoWorld.ua" tvg-chno="8315" tvg-name="Viasat Kino World" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/56/Viasat_Kino_World_2025.svg/revision/latest?cb=20250506211132" tvg-country="UA" tvg-language="rus" group-title="Movies" nexus-score="25",Viasat Kino World (576p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://138.201.201.47/playlist.php?id=viasat_world
 #EXTINF:-1 tvg-id="Z.ua" tvg-chno="8318" tvg-name="Z" tvg-logo="https://i.imgur.com/E5aV5aa.png" tvg-country="UA" tvg-language="ukr" group-title="Undefined" nexus-score="0",Z (1080p)
 https://stream.ztv.zp.ua/hls/live.m3u8
 #EXTINF:-1 tvg-id="TV7Kharkiv.ua" tvg-chno="10871" tvg-name="TV7 Kharkiv" tvg-logo="https://images.seeklogo.com/logo-png/43/1/channel-7-kharkiv-logo-png_seeklogo-439929.png" tvg-country="UA" tvg-language="ukr" group-title="Entertainment" nexus-score="98",TV7 Kharkiv (576p)
 https://twitch.n4ri.xyz/tv7kharkov/index.m3u8
-#EXTINF:-1 tvg-id="PravdaTUTLviv.ua" tvg-chno="10892" tvg-name="PravdaTUT Lviv" tvg-logo="https://i.imgur.com/IloW37o.png" tvg-country="UA" tvg-language="ukr" group-title="Undefined" nexus-score="0",PravdaTUT Lviv
+#EXTINF:-1 tvg-id="PravdaTUTLviv.ua" tvg-chno="10892" tvg-name="PravdaTUT Lviv" tvg-logo="https://i.imgur.com/IloW37o.png" tvg-country="UA" tvg-language="ukr" group-title="Undefined" nexus-score="30",PravdaTUT Lviv (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://138.201.201.47/playlist.php?id=pravda_lviv
 #EXTINF:-1 tvg-id="AvtoradioUkraine.ua" tvg-chno="10916" tvg-name="Avtoradio Ukraine" tvg-logo="https://i.imgur.com/4m6ZnU3.png" tvg-country="UA" tvg-language="ukr" group-title="Auto" nexus-score="0",Avtoradio Ukraine
@@ -254,7 +254,7 @@ https://cdn15.live-tv.cloud/suspilne/suspilnechernigiv-abr/playlist.m3u8
 https://cdn15.live-tv.cloud/suspilne/suspilnechernivci-abr/playlist.m3u8
 #EXTINF:-1 tvg-id="SuspilneDnipro.ua" tvg-chno="10960" tvg-name="Suspilne. Dnipro" tvg-logo="https://i.imgur.com/nMHd9FK.png" tvg-country="UA" tvg-language="ukr" group-title="General" nexus-score="0",Suspilne. Dnipro
 https://cdn15.live-tv.cloud/suspilne/suspdnipro-abr/playlist.m3u8
-#EXTINF:-1 tvg-id="SuspilneDonbas.ua" tvg-chno="10961" tvg-name="Suspilne. Donbas" tvg-logo="https://i.imgur.com/GPXrpJC.png" tvg-country="UA" tvg-language="ukr" group-title="General" nexus-score="36",Suspilne. Donbas (1080p)
+#EXTINF:-1 tvg-id="SuspilneDonbas.ua" tvg-chno="10961" tvg-name="Suspilne. Donbas" tvg-logo="https://i.imgur.com/GPXrpJC.png" tvg-country="UA" tvg-language="ukr" group-title="General" nexus-score="55",Suspilne. Donbas (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://138.201.201.47/playlist.php?id=suspilne-donbas
 #EXTINF:-1 tvg-id="SuspilneIvanoFrankivsk.ua" tvg-chno="10962" tvg-name="Suspilne. Ivano-Frankivsk" tvg-logo="https://i.imgur.com/ApKFK5p.png" tvg-country="UA" tvg-language="ukr" group-title="Undefined" nexus-score="0",Suspilne. Ivano-Frankivsk
